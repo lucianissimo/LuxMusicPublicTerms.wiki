@@ -1,0 +1,1 @@
+Questi termini di utilizzo sono stati sviluppati da una singola persona e sono regolati dalle leggi in vigore nello Stato in cui il proprietario del bot si trova. Per qualsiasi domanda o problema relativo al bot, è possibile contattare il supporto via email all'indirizzo [luxmusic@protonmail.com](mailto:luxmusic@protonmail.com).
