@@ -31,3 +31,7 @@
 15. Intero accordo. Questi termini di utilizzo costituiscono l'intero accordo tra l'utente e il proprietario del bot di riproduzione musicale per Discord, sostituendo qualsiasi precedente accordo o accordo verbale o scritto.
 
 16. Modifiche ai termini. Ci riserviamo il diritto di modificare questi termini di utilizzo in qualsiasi momento e senza preavviso. Si prega di verificare periodicamente i termini di utilizzo per assicurarsi di essere sempre a conoscenza delle ultime modifiche.
+
+17. Non Affiliato. Il mio bot non è affiliato con Discord. Discord non è responsabile per eventuali danni causati dal mio bot.
+
+mail di contatto: [luxmusic@protonmail.com](mailto:luxmusic@protonmail.com)
