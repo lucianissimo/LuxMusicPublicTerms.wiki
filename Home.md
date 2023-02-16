@@ -12,9 +12,9 @@
 
 6. Limitazione di responsabilità. L'utilizzo del bot di riproduzione musicale per Discord è a proprio rischio. In nessun caso saremo responsabili per eventuali danni diretti, indiretti, speciali, consequenziali o punitivi derivanti dall'utilizzo del bot, anche se siamo stati avvertiti della possibilità di tali danni. L'utente accetta inoltre di manlevare e tenere indenne il proprietario del bot da qualsiasi pretesa, responsabilità, danno o spesa, comprese le spese legali, derivanti dal suo utilizzo del bot.
 
-7. Esclusione di garanzie. Il bot di riproduzione musicale per Discord è fornito "così com'è" e senza garanzie di alcun tipo, esplicite o implicite. Non garantiamo che il bot sia privo di errori o che funzionerà in modo ininterrotto, sicuro o privo di virus o altri componenti dannosi.
+7. Esclusione di garanzie e eventuale supporto tecnico. Il bot di riproduzione musicale per Discord è fornito "così com'è" e senza garanzie di alcun tipo, esplicite o implicite. Non garantiamo che il bot sia privo di errori o che funzionerà in modo ininterrotto, sicuro o privo di virus o altri componenti dannosi. Non forniamo garanzie di funzionamento del bot di riproduzione musicale per Discord. Tuttavia, ci impegniamo a fornire dove possibile e se di nostra competenza supporto tecnico possibile in caso di problemi. L'utente può contattare il supporto tecnico all'indirizzo email fornito.
 
-8. Modifiche ai termini. Ci riserviamo il diritto di modificare questi termini di utilizzo in qualsiasi momento e senza preavviso. Si prega di verificare periodicamente i termini di utilizzo per assicurarsi di essere sempre a conoscenza delle ultime modifiche.
+8. Lingua. La versione in lingua Italiana (Italia, Italiano) di questi termini di utilizzo prevarrà su qualsiasi versione tradotta in altre lingue.
 
 9. Sospensione dell'accesso. Ci riserviamo il diritto di sospendere l'accesso al bot di riproduzione musicale per Discord, senza preavviso e a nostra esclusiva discrezione, per qualsiasi motivo, incluso ma non limitato a violazioni di questi termini di utilizzo.
 
@@ -26,4 +26,4 @@
 
 13. Intero accordo. Questi termini di utilizzo costituiscono l'intero accordo tra l'utente e il proprietario del bot di riproduzione musicale per Discord, sostituendo qualsiasi precedente accordo o accordo verbale o scritto.
 
-14. Lingua. La versione in lingua Italiana (Italia, Italiano) di questi termini di utilizzo prevarrà su qualsiasi versione tradotta in altre lingue.
+14. Modifiche ai termini. Ci riserviamo il diritto di modificare questi termini di utilizzo in qualsiasi momento e senza preavviso. Si prega di verificare periodicamente i termini di utilizzo per assicurarsi di essere sempre a conoscenza delle ultime modifiche.
