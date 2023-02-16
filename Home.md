@@ -1,4 +1,4 @@
-# ## Termini di utilizzo del bot di riproduzione musicale per il Bod Discord Lux Music:
+# Termini di utilizzo del bot di riproduzione musicale per il Bod Discord Lux Music:
 
 1. Accettazione dei termini. L'utilizzo del bot di riproduzione musicale per Discord implica l'accettazione di questi termini di utilizzo. Se non si accettano questi termini, non utilizzare il bot.
 
